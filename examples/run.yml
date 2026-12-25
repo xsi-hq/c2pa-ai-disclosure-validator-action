@@ -1,0 +1,19 @@
+name: Run C2PA and AI Disclosure Validator
+on:
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: result
+        uses: xsi-hq/c2pa-ai-disclosure-validator-action@v1
+        with:
+          apify-token: ${{ secrets.APIFY_TOKEN }}
+          urls: |
+            https://example.com
+      - uses: actions/upload-artifact@v4
+        with:
+          name: c2pa
+          path: c2pa
