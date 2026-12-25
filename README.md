@@ -71,6 +71,10 @@ Importable n8n workflow: [n8n/c2pa-ai-disclosure-validator-n8n.json](n8n/c2pa-ai
 
 Importable Make blueprint: [make/c2pa-ai-disclosure-validator-make.json](make/c2pa-ai-disclosure-validator-make.json). In the Make Scenario Builder, open the three dots menu, choose Import blueprint, and select this file. It uses the Make HTTP module to call the public paid Apify Actor [xsi/c2pa-ai-disclosure-validator](https://apify.com/xsi/c2pa-ai-disclosure-validator) at `https://api.apify.com/v2/acts/xsi~c2pa-ai-disclosure-validator/run-sync-get-dataset-items` with `maxTotalChargeUsd=1`. Replace `YOUR_APIFY_TOKEN` in the Authorization header with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.
 
+## Activepieces flow
+
+Importable Activepieces flow: [activepieces/c2pa-ai-disclosure-validator-activepieces.json](activepieces/c2pa-ai-disclosure-validator-activepieces.json). In Activepieces, open Automations, choose Import Flow, and select this file. It uses the Activepieces HTTP piece to POST to the public paid Apify Actor [xsi/c2pa-ai-disclosure-validator](https://apify.com/xsi/c2pa-ai-disclosure-validator) at `https://api.apify.com/v2/acts/xsi~c2pa-ai-disclosure-validator/run-sync-get-dataset-items` with `maxTotalChargeUsd=1`. Replace `YOUR_APIFY_TOKEN` in the Authorization header with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.
+
 ## License
 
 MIT
